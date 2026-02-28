@@ -1,0 +1,289 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    background-color: azure;
+    scroll-behavior: smooth;
+}
+h1{
+    font-weight: bolder;
+    text-align: center;
+    margin: 40px 0;
+}
+.parent{
+    display: flex;
+    margin-top: 50px;
+}
+
+.child-1{
+    width: 150px;
+    height: 150px;
+    background-color: #0D47A1;
+    clip-path: polygon(50% 0%, 100% 50%, 50% 100%, 0% 50%);
+    position: relative;
+    z-index: 1;
+    margin-left: 20px;
+}
+.child-2{
+    width: 150px;
+    height: 150px;
+    background-color:#1565C0;
+    z-index: 1;
+    clip-path: polygon(50% 0%, 100% 50%, 50% 100%, 0% 50%);
+    margin-left: -40px;
+}
+.child-3{
+    width: 150px;
+    height: 150px;
+    background-color: #1976D2;
+  margin-left: -40px;
+      clip-path: polygon(50% 0%, 100% 50%, 50% 100%, 0% 50%);
+      z-index: 3;
+}.child-4{
+    width: 150px;
+    height: 150px;
+    background-color:#1E88E5;
+    margin-left: -40px;
+    clip-path: polygon(50% 0%, 100% 50%, 50% 100%, 0% 50%);
+    z-index: 4;
+}
+.child-5{
+    width: 150px;
+    height: 150px;
+    background-color:#42A5F5;
+    margin-left: -40px;
+    clip-path: polygon(50% 0%, 100% 50%, 50% 100%, 0% 50%);
+    z-index: 5;
+}
+.child-6{
+      width: 150px;
+    height: 150px;
+    background-color:#64B5F6;
+    margin-left: -40px;
+    clip-path: polygon(50% 0%, 100% 50%, 50% 100%, 0% 50%);
+    z-index: 5;
+}
+.child-7{
+      width: 150px;
+    height: 150px;
+    background-color:#90CAF9;
+    margin-left: -40px;
+    clip-path: polygon(50% 0%, 100% 50%, 50% 100%, 0% 50%);
+    z-index: 5;
+}
+.child-8{
+      width: 150px;
+    height: 150px;
+    background-color:#BBDEFB;
+    margin-left: -40px;
+    clip-path: polygon(50% 0%, 100% 50%, 50% 100%, 0% 50%);
+    z-index: 5;
+}
+.circle{
+    display: flex;
+    margin-top: 50px;
+    position: relative;
+}
+.circle-1{
+    width: 150px;
+    height: 150px;
+    z-index: 1;
+    border-radius: 50%;
+    background-color:goldenrod;
+    margin-left: 20px;
+}
+.circle-2{
+    width: 150px;
+    height: 150px;
+    z-index: 1;
+    border-radius: 50%;
+    background-color:#F9A825;
+    margin-left: -50px;
+}
+.circle-3{
+    width: 150px;
+    height: 150px;
+    z-index: 1;
+    border-radius: 50%;
+    background-color:#FBC02D;
+    margin-left: -50px;
+}
+.circle-4{
+    width: 150px;
+    height: 150px;
+    z-index: 1;
+    border-radius: 50%;
+    background-color:#FDD835;
+    margin-left: -50px;
+}
+.circle-5{
+    width: 150px;
+    height: 150px;
+    z-index: 1;
+    border-radius: 50%;
+    background-color:#FFEB3B;
+    margin-left: -50px;
+}
+.circle-6{
+     width: 150px;
+    height: 150px;
+    z-index: 1;
+    border-radius: 50%;
+    background-color:#FFEE58;
+    margin-left: -50px;
+}
+.circle-7{
+     width: 150px;
+    height: 150px;
+    z-index: 1;
+    border-radius: 50%;
+    background-color:#FFF176;
+    margin-left: -50px;
+}
+.circle-8{
+     width: 150px;
+    height: 150px;
+    z-index: 1;
+    border-radius: 50%;
+    background-color:#FFF59D;
+    margin-left: -50px;
+}
+.square{
+    display: flex;
+    margin-top: 50px;
+    position: sticky;
+}
+.square-1{
+    width: 150px;
+    height: 150px;
+    background-color: #BF360C;
+    margin-left: 20px;
+    z-index: 1;
+}
+.square-2{
+    width: 150px;
+    height: 150px;
+    background-color:#D84315;
+    z-index: 1;
+    margin-left: -50px;
+}
+.square-3{
+      width: 150px;
+    height: 150px;
+    background-color:#E64A19;
+    z-index: 1;
+    margin-left: -50px;
+}
+.square-4{
+      width: 150px;
+    height: 150px;
+    background-color:#F4511E;
+    z-index: 1;
+    margin-left: -50px;
+}
+.square-5{
+      width: 150px;
+    height: 150px;
+    background-color:#FF5722;
+    z-index: 1;
+    margin-left: -50px;
+}
+.square-6{
+     width: 150px;
+    height: 150px;
+    background-color:#FF7043;
+    z-index: 1;
+    margin-left: -50px;
+}
+.square-7{
+     width: 150px;
+    height: 150px;
+    background-color:#FF8A65;
+    z-index: 1;
+    margin-left: -50px;
+}
+.square-8{
+     width: 110px;
+    height: 150px;
+    background-color:#FFAB91;
+    z-index: 1;
+    margin-left: -50px;
+}
+.octagon{
+    display: flex;
+    margin-top: 50px;
+    position: relative;
+}
+.octagon-1{
+    width: 150px;
+    height: 150px;
+    z-index: 1;
+    margin-left: 20px;
+    margin-bottom:20px ;
+    clip-path: polygon(30% 0%, 70% 0%, 100% 30%, 100% 70%, 70% 100%, 30% 100%, 0% 70%, 0% 30%);
+    background-color:#4A148C;
+}
+.octagon-2{
+     width: 150px;
+    height: 150px;
+    z-index: 1;
+    margin-bottom:20px ;
+    margin-left: -40px;
+    clip-path: polygon(30% 0%, 70% 0%, 100% 30%, 100% 70%, 70% 100%, 30% 100%, 0% 70%, 0% 30%);
+    background-color:#6A1B9A;
+}
+.octagon-3{
+      width: 150px;
+    height: 150px;
+    z-index: 1;
+    margin-bottom:20px ;
+    margin-left: -40px;
+    clip-path: polygon(30% 0%, 70% 0%, 100% 30%, 100% 70%, 70% 100%, 30% 100%, 0% 70%, 0% 30%);
+    background-color:#7B1FA2;
+}
+.octagon-4{
+     width: 150px;
+    height: 150px;
+    z-index: 1;
+    margin-bottom:20px ;
+    margin-left: -40px;
+    clip-path: polygon(30% 0%, 70% 0%, 100% 30%, 100% 70%, 70% 100%, 30% 100%, 0% 70%, 0% 30%);
+    background-color:#8E24AA;
+}
+.octagon-5{
+     width: 150px;
+    height: 150px;
+    z-index: 1;
+    margin-bottom:20px ;
+    margin-left: -40px;
+    clip-path: polygon(30% 0%, 70% 0%, 100% 30%, 100% 70%, 70% 100%, 30% 100%, 0% 70%, 0% 30%);
+    background-color:#9C27B0;   
+}
+.octagon-6{
+    width: 150px;
+    height: 150px;
+    z-index: 1;
+    margin-bottom:20px ;
+    margin-left: -40px;
+    clip-path: polygon(30% 0%, 70% 0%, 100% 30%, 100% 70%, 70% 100%, 30% 100%, 0% 70%, 0% 30%);
+    background-color:#AB47BC;   
+}
+.octagon-7{
+    width: 150px;
+    height: 150px;
+    z-index: 1;
+    margin-bottom:20px ;
+    margin-left: -40px;
+    clip-path: polygon(30% 0%, 70% 0%, 100% 30%, 100% 70%, 70% 100%, 30% 100%, 0% 70%, 0% 30%);
+    background-color:#BA68C8;   
+}
+.octagon-8{
+    width: 150px;
+    height: 150px;
+    z-index: 1;
+    margin-bottom:20px ;
+    margin-left: -40px;
+    clip-path: polygon(30% 0%, 70% 0%, 100% 30%, 100% 70%, 70% 100%, 30% 100%, 0% 70%, 0% 30%);
+    background-color:#CE93D8;   
+}
+
+  
